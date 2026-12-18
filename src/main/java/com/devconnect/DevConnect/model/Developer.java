@@ -47,6 +47,9 @@ public class Developer {
     )
     private List<Skill> skills;
 
+    @Column(name = "years_of_experience")
+    private Double yearsOfExperience;
+
     @Column(name = "linkedin_url")
     private String linkedInURL;
 
@@ -128,6 +131,18 @@ public class Developer {
     }
     public List<Skill> getSkills() {
         return skills;
+    }
+
+    public void setSkills(List<Skill> skills) {
+        this.skills = new ArrayList<>(skills);
+    }
+
+    public Double getYearsOfExperience() {
+        return yearsOfExperience;
+    }
+
+    public void setYearsOfExperience(Double yearsOfExperience) {
+        this.yearsOfExperience = yearsOfExperience;
     }
 
     public void addSkills(List<Skill> skills) {
